@@ -1,0 +1,3 @@
+python vla-scripts/merge_lora_weights_and_save.py \
+        --base_checkpoint /inspire/hdd/project/socialsimulation/chenfangke-253108540237/tsli/huggingface/openvla-7b \
+        --lora_finetuned_checkpoint_dir /inspire/hdd/project/socialsimulation/chenfangke-253108540237/tsli/openvla-oft/training_results/openvla-7b+libero_goal_no_noops+b8+lr-0.0005+lora-r32+dropout-0.0--image_aug--agentview+bird_view--50000_chkpt

@@ -1,0 +1,14 @@
+# Ignore specific large files
+large_dataset.zip
+video_render.mp4
+
+# Ignore entire directories
+data_storage/
+experiments/logs/
+logs/
+rollouts/
+training_results/
+wandb/
+# Ignore all files with a certain extension
+*.log
+*.exe
